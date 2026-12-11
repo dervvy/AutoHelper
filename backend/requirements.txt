@@ -1,0 +1,7 @@
+fastapi[standard]
+sqlalchemy>=2.0.52
+alembic
+pwdlib[argon2]
+PyJWT
+pytest
+httpx
